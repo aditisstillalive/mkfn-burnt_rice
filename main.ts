@@ -6,9 +6,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const STEPS: string[] = [
-  "Heat off, lid off, pot onto a cold wet towel. Don't stir; smoke seeps up as it sits.",
-  "Spoon the top rice into a wide bowl, centre out. Leave the bottom 1 cm and any brown grains stuck.",
-  "Fluff with a fork, let smoky steam escape 2 min, then rest 5 min under a dry towel.",
+  "Heat off, pot onto a cold wet towel. Don't stir; the smell climbs while it sits.",
+  "Spoon the top rice into a wide bowl, centre out, no pressing. Leave the bottom 1 cm and every brown grain.",
+  "Fork-fluff, 2 min uncovered so smoky steam escapes, then 5 min under a dry towel.",
 ];
 
 const text = STEPS.map((s, i) => `${i + 1}. ${s}`).join("\n");
